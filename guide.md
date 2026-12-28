@@ -53,7 +53,7 @@ Add a line of your own if you like. Your thoughts collect on Home's **Think**: a
 
 On a web page in Pocketoni's browser, **Ask** (beside •••) answers questions about the page and your library; your first question saves the page, so the conversation is kept.
 
-Under any answer, **Look it up on Wikipedia** (the book icon) answers from Wikipedia's articles instead, citing them: only a few search words go to Wikipedia, and only when you tap.
+Under most answers, **Look it up on Wikipedia** (the book icon) answers from Wikipedia's articles instead, citing them: only a few search words go to Wikipedia, and only when you tap.
 
 ## Share
 
