@@ -8,7 +8,7 @@ permalink: /privacy/
 
 # Pocketoni privacy policy
 
-Effective 18 December 2026.
+Effective 27 December 2026.
 
 Pocketoni is made by AlurLabs ("we"). This policy explains what happens to your information when you use the Pocketoni app on iPhone, iPad and Mac.
 
@@ -31,12 +31,13 @@ Pocketoni connects to the internet only to do what you ask:
 - **Pages you save and open.** To fill in a save's details and keep its Reader copy, Pocketoni fetches the page directly from its website. The website sees a request from your device, as it would from a browser, and Pocketoni names itself as Pocketoni in the request. If the website turns that request away, Pocketoni opens the page in its built-in browser instead, unseen, as if you had opened it in Browse (below): the page's own scripts and cookies work as they do there.
 - **Browse.** Pages you open in Pocketoni's browser load directly from their websites, which may set cookies and keep their own records. Searches go to the search engine you pick in Settings (DuckDuckGo, Google, Bing or Brave) under its privacy policy. Settings › Clear history and website data removes visited pages, cookies and site storage.
 - **Research from the web.** When you search from a note's Sources panel, the words in the search box go to your search engine, only when you press Search, and the results open in Pocketoni's browser as in Browse.
+- **Look it up on Wikipedia.** When you tap Look it up on Wikipedia under an answer in Ask, a few search words go to Wikipedia's search, in your device's language and, if nothing is found there, in English. They're picked on your device, by its model or from the main words, from your question and what you're reading; nothing else is sent: not your whole question, the article or note, your highlights or the answer. Wikipedia sees a request from your device, with Pocketoni named in it, and keeps it under the Wikimedia Foundation's privacy policy. The articles it sends back are read by the model on your device, and an article you open from an answer loads in Pocketoni's browser as in Browse.
 - **The browser extensions.** Save to Pocketoni for Safari and Chrome reads the address and title of the tab you're on only when you click it, and hands them to Pocketoni on the same Mac. It sends nothing anywhere else.
 - **Links you open in other apps** are handled by those apps.
 
 ## Summaries and Ask
 
-Article summaries and answers in Ask are made on your device, by Apple Intelligence or, on a Mac with Apple silicon, by Google's Gemma if you download it. The article text, your questions and the answers aren't sent to us or to anyone else.
+Article summaries and answers in Ask are made on your device, by Apple Intelligence or, on a Mac with Apple silicon, by Google's Gemma if you download it. The article text, your questions and the answers aren't sent to us or to anyone else. The only words that leave your device from Ask are the search words of Look it up on Wikipedia (above), and only when you tap it. Asking about a page you haven't saved, in Pocketoni's browser, fetches it from its website as saving it does (above).
 
 ## Gemma's download and updates
 
