@@ -8,6 +8,10 @@ permalink: /install/
 
 <p class="note"><b>First, sign up for the beta.</b> TestFlight only lets you install Pocketoni after we've invited you, so <a href="{{ site.signup_url }}">fill in the sign-up form</a> before anything else. Already signed up? Wait for the invitation email, then follow the steps below.</p>
 
+{% if site.signup_url != "" %}
+<p><a class="button" href="{{ site.signup_url }}">Join the beta</a></p>
+{% endif %}
+
 Pocketoni isn't in the App Store yet. While it's being tested, you get it through **TestFlight**, a free app made by Apple for trying apps early. It takes about five minutes, and there's nothing to pay.
 
 **You need:** an iPhone or iPad with iOS 16 or newer, or a Mac with macOS 14 or newer. You'll sign in with the same account you use for the App Store.
