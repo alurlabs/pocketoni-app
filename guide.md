@@ -14,7 +14,7 @@ Pocketoni takes you from what you read to what you write: save articles, keep th
 
 - **iPhone and iPad:** in Safari or any app, tap **Share**, then **Pocketoni**. If you don't see it, tap **More** at the end of the row and turn Pocketoni on (drag it to the front to keep it handy).
 - **Mac:** **Share › Pocketoni** in Safari, News, Notes, Mail and other apps (the first time, choose **Edit Extensions…** at the end of the Share menu and tick Pocketoni); or click **Save to Pocketoni** in Safari's toolbar (turn it on in Safari › Settings › Extensions), or use the Chrome extension.
-- **Anywhere:** **＋** (Save a link) and paste a link, or **Import** your browser's bookmarks or another read-later app's CSV export (Settings › Library & sync).
+- **Anywhere:** **＋** (Save a link) and paste a link, or **Import** your browser's bookmarks or a CSV file of links (with a url column) (Settings › Library & sync).
 
 Pocketoni fetches the page's details and keeps a clean copy for Reader view, so you can read it offline. Home's **Read** column lists saves you haven't opened yet.
 
