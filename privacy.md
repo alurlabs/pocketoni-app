@@ -8,13 +8,13 @@ permalink: /privacy/
 
 # Pocketoni privacy policy
 
-Effective 27 December 2026.
+Effective 28 December 2026.
 
 Pocketoni is made by AlurLabs ("we"). This policy explains what happens to your information when you use the Pocketoni app on iPhone, iPad and Mac.
 
 ## The short version
 
-The app doesn't collect your information. Pocketoni has no account, no Pocketoni servers, no advertising, no analytics and no tracking. Your library stays on your devices and in the storage you choose. If you sign up for the beta, we keep the email address you give us (below).
+The app doesn't collect what's in your library. Pocketoni has no account, no Pocketoni servers, no advertising and no tracking. Your library stays on your devices and in the storage you choose. The app counts which of its features are used, never what's in them, and you can turn that off (Usage counts, below). If you sign up for the beta, we keep the email address you give us (below).
 
 ## What stays on your device
 
@@ -46,6 +46,14 @@ If you choose Gemma in Settings › AI, Pocketoni downloads it from Hugging Face
 ## Diagnostic log
 
 Pocketoni keeps a log on your device of what happened in the app over the last 7 days, to help when something goes wrong: for example when it started, that a sync brought 3 changes, which model made a summary and how long it took, or that one failed and why. It doesn't contain your links, titles, highlights, notes, questions or answers. You can read it in Settings › About › Diagnostic log and clear it there. It leaves your device only if you share or copy it, for example with Report a problem, and only to the place you pick.
+
+## Usage counts
+
+To learn which features are used and which aren't, Pocketoni counts when the app is opened, which screens are shown, and which features are used, each with the hour it happened in: for example that something was saved from the share sheet, a highlight was made, Ask was asked about a note, or a note was sent to Notion. With each count go the app's version and build, whether it's an iPhone, an iPad or a Mac, which kind of model the app uses (Apple Intelligence, Gemma or none), and roughly how big the library is (none, 1 to 10, 11 to 100, or more than 100 saves).
+
+The counts never contain what's in your library or what you type: no titles, links, websites, text, highlights, questions, answers, notes or their names, tags, file names or search words. They're sent to PostHog, an analytics service, on its servers in the United States, under a random number made on your device rather than your name, email address or Apple account; PostHog is set not to keep your device's internet address, and not to work out where you are. We use the counts only to improve Pocketoni, and don't sell them or share them with anyone else. Counts are sent only from the released versions: on TestFlight, on the App Store, and the Mac version downloaded from Pocketoni's website.
+
+You can turn this off in Settings › About › Share usage. Nothing more is sent from then on, and the random number is forgotten: if you turn it on again, a new one is made.
 
 ## Photos
 
