@@ -51,6 +51,14 @@ Add a line of your own if you like. Your thoughts collect on Home's **Think**: a
 
 **Ask**, in Reader view or a note, answers questions about what you're reading: a summary, what's missing, counterpoints, or anything you type. Answers are made on your device, with Apple Intelligence or, on a Mac with Apple silicon, Gemma (Settings › AI). They know nothing past their training, so check what matters.
 
+On a web page in Pocketoni's browser, **Ask** (beside •••) answers questions about the page and your library; your first question saves the page, so the conversation is kept.
+
+Under any answer, **Look it up on Wikipedia** (the book icon) answers from Wikipedia's articles instead, citing them: only a few search words go to Wikipedia, and only when you tap.
+
+## Share
+
+A note's **••• › Share and export…** holds every way out of it: Write a post, Send to Evernote, Notion, Google Docs or Obsidian, Export as Word…, Copy and Copy as Markdown. In Reader view, **Share** in the bottom bar has Share…, Write a post, Copy link and Open in Safari.
+
 ## Sync and your library
 
 Pocketoni has no account and no server. To use it on more than one device, turn on sync in **Settings › Library & sync** on each, and choose the same place in iCloud Drive: each device keeps a file there and reads the others'. A change usually reaches your other devices within a minute or two, sometimes longer, depending on iCloud.
@@ -59,7 +67,9 @@ Export your library now and then (Settings › Library & sync › Export library
 
 ## The tour and tips
 
-The first time you open Pocketoni, three short cards show what it's for, and one question asks what you write and read. Then the **tour** takes you through the five things Pocketoni does, one at a time, on a short practice article: **save** it, **highlight** two sentences and say where you stand, **ask** about one (or highlight one more, on devices without Apple Intelligence), **write** your response from your thoughts, and **share** it the way that fits what you write. A card at the bottom says what to do next; each step moves on when you've done it. **Skip** stops it; Home's **Your first five minutes** resumes it or starts it over, and so does Settings › Help › **Take the tour**. What you make in the tour stays in your library; delete the practice article like any save.
+The first time you open Pocketoni, a first screen says what it's for, three short cards show how, and one question asks what you write and where you read. Then the **tour** takes you through what Pocketoni does, one step at a time, on a short practice article: **save** it from its web page, **read** it in Reader view, **highlight** its three sentences in bold and say where you stand, **ask** about one (What's the argument?), **write** your response with Write my response, and **share** it the way that fits what you write. A card beside the button to use says what to do next; each step moves on when you've done it. Leave the tour's article or note to look around and the card shrinks to a small chip at the bottom: tap it to see the card again.
+
+Your **thoughts** on an article are your highlights where you said where you stand (Agree, Counterpoint, Question) or added a note, and the questions you asked about its passages. With three, Write my response makes an outline of them: **Draft it for me** has the model write paragraphs from your points, and **Use my outline** makes the outline itself the note, for you to write. **Skip** stops it; Home's **Your first five minutes** resumes it or starts it over, and so does Settings › Help › **Take the tour**. What you make in the tour stays in your library; delete the practice article like any save.
 
 Settings › Help also has **Show the welcome again** and **What you write and read**. Tips show once, the first time you open a screen or do something, next to the button they're about, and later a few cards on Home offer things when they become useful, such as saving from Safari or turning on sync; **Show again** beside Tips in Settings › Help brings them all back.
 
