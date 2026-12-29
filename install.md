@@ -8,10 +8,6 @@ permalink: /install/
 
 <p class="note"><b>First, sign up for the beta.</b> TestFlight only lets you install Pocketoni after we've invited you, so <a href="{{ site.signup_url }}">fill in the sign-up form</a> before anything else. Already signed up? Wait for the invitation email, then follow the steps below.</p>
 
-{% if site.signup_url != "" %}
-<p><a class="button" href="{{ site.signup_url }}">Join the beta</a></p>
-{% endif %}
-
 Pocketoni isn't in the App Store yet. While it's being tested, you get it through **TestFlight**, a free app made by Apple for trying apps early. It takes about five minutes, and there's nothing to pay.
 
 **You need:** an iPhone or iPad with iOS 16 or newer, or a Mac with macOS 14 or newer. You'll sign in with the same account you use for the App Store.
@@ -20,7 +16,6 @@ Pocketoni isn't in the App Store yet. While it's being tested, you get it throug
 <img src="{{ '/assets/install/1-signup.svg' | relative_url }}" alt="An email from TestFlight saying you're invited to test Pocketoni">
 <div>
 <h2><span>1</span> Sign up, then wait for an email</h2>
-<p>Fill in the <a href="{{ site.signup_url }}">sign-up form</a>. When we add you, an invitation comes to the email address you gave us. It can take a few days.</p>
 <p><b>What it looks like:</b> an email from <b>TestFlight</b>, sent by Apple for us (AlurLabs), saying you're invited to test <b>Pocketoni</b>, with a blue <b>View in TestFlight</b> button. It's a real email from Apple, not a scam, and you don't need to reply to it. If you don't see it, look in your junk or spam folder.</p>
 <p>Sometimes we send a <b>link</b> instead, by email or message. Opening it shows a TestFlight page about Pocketoni with a way to join. Either one works; you only need one.</p>
 <p>Keep the email until you've finished step 4.</p>
